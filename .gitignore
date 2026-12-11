@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+GOT_2D/experiments/train/
+GOT_3D/experiments/train/
+
+# Free-surface experiment files are distributed through Zenodo.
+/freesurface/*
+!/freesurface/README.md
